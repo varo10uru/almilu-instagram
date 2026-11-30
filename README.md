@@ -22,7 +22,7 @@ La Mac dispara "Publicar" porque GitHub atrasa sus horarios (en ORUM, hasta 5 ho
 ## Puesta en marcha (una sola vez, la hacés vos)
 
 1. **Página de Facebook vinculada a @almilu.uy.** En la app de Instagram: Editar perfil → Página → conectar la página de Facebook de ALMILU (o crearla). La API de Meta publica en Instagram a través de esa página.
-2. **App de Meta.** Sirve la que ya existe, "ORUM Publicaciones" (modo desarrollo). La cuenta de Facebook con la que generás el token tiene que ser administradora de la app **y** de la página de ALMILU. Si la página es de otra cuenta de Facebook, sumá tu cuenta como administradora de la página (o sumá esa cuenta a la app: Roles → Administradores).
+2. **App de Meta.** Sirve la que ya existe, "ORUM Publicaciones" (activa desde el 25/11/2026: menú Publicar; si vuelve a "Sin publicar", lo de Facebook no se ve en público). La cuenta de Facebook con la que generás el token tiene que ser administradora de la app **y** de la página de ALMILU. Si la página es de otra cuenta de Facebook, sumá tu cuenta como administradora de la página (o sumá esa cuenta a la app: Roles → Administradores).
 3. **Token.** En el Explorador de la API Graph (developers.facebook.com/tools/explorer):
    1. Elegí la app y tocá "Obtener token de acceso de usuario".
    2. Agregá los permisos `instagram_basic`, `instagram_content_publish`, `instagram_manage_insights`, `pages_show_list`, `pages_read_engagement`, `business_management` y `pages_manage_posts`.
