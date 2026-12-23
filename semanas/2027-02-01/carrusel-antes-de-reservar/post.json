@@ -1,0 +1,32 @@
+{
+  "fecha": "2027-02-01",
+  "hora": "11:30",
+  "tipo": "carrusel",
+  "tema": "Antes de reservar, qué saber",
+  "texto": "Antes de reservar, lo que conviene saber: check-in 14:00, check-out 10:00 y mínimo 2 noches en temporada alta.\n\nCasas para hasta 6 personas, cada una con piscina propia. La posada, con habitaciones para dos o tres.\n\nLo que no esté acá, preguntanos.\nWhatsApp 096 402 185 · enlace en el perfil.",
+  "hashtags": [
+    "#PuntaDelDiablo",
+    "#PosadaAlmilu",
+    "#CasaConPiscina",
+    "#RochaUruguay",
+    "#VeranoEnLaCosta"
+  ],
+  "piezas": [
+    {
+      "alt": "Una de las casas de ALMILU con la piscina y la fachada de madera. Texto: Antes de reservar. Lo que conviene saber."
+    },
+    {
+      "alt": "Piscina de ALMILU 2 con el agua celeste. Texto: entrada y salida. Check-in 14:00, check-out 10:00, mínimo 2 noches en temporada alta."
+    },
+    {
+      "alt": "Piscina de ALMILU 1 con el agua celeste y pasto alrededor. Texto: casas para hasta 6 personas, piscina propia en cada casa, posada con habitaciones para dos o tres."
+    },
+    {
+      "alt": "Cartel de madera con el logo de ALMILU y la palabra Posada. Texto: contanos cuántos son y tus fechas. WhatsApp 096 402 185, enlace en el perfil."
+    }
+  ],
+  "ia": false,
+  "credito_campi": false,
+  "aprobado": true,
+  "a_mano": true
+}
