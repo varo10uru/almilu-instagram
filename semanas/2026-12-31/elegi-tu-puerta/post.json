@@ -1,0 +1,44 @@
+{
+  "fecha": "2026-12-31",
+  "hora": "20:00",
+  "tipo": "carrusel",
+  "tema": "¿Con qué puerta te quedás?",
+  "texto": "¿Con qué puerta te quedás? Decinos el número en los comentarios.\n\nLa 8 y la 12 son para dos. La 9, la 10, la 13 y la 14, para tres. Todas con baño propio, kitchenette y aire, a una cuadra del médano.\n\nSeguinos: todos los días subimos a historias las fechas libres.\n\nEn febrero todavía hay lugar en la posada. Contanos cuántos son y tus días.\nWhatsApp 096 402 185 · enlace en el perfil.",
+  "hashtags": [
+    "#PuntaDelDiablo",
+    "#UruguayNatural",
+    "#EscapadaEnPareja",
+    "#TurismoUruguay",
+    "#RochaUruguay"
+  ],
+  "piezas": [
+    {
+      "alt": "Puerta de madera tallada de la habitación 12 de la posada, con su cartel. Texto: ¿con qué puerta te quedás? Seis habitaciones para febrero."
+    },
+    {
+      "alt": "Cartel de madera tallada con el número 8 y el árbol de ALMILU. Texto: la 8, para dos, da al jardín."
+    },
+    {
+      "alt": "Cartel de madera tallada con el número 9. Texto: la 9, para tres, da al jardín."
+    },
+    {
+      "alt": "Puerta tallada de la habitación 10, con su cartel y un cuadro de barcas. Texto: la 10, para tres, da al jardín."
+    },
+    {
+      "alt": "Ventanal de la habitación 12 abierto a la terraza de madera. Texto: la 12, para dos, arriba, con terraza."
+    },
+    {
+      "alt": "Entrada de la habitación 13 por el deck de madera. Texto: la 13, para tres, arriba, da al deck."
+    },
+    {
+      "alt": "Entrada de la habitación 14 por el deck, con su cartel tallado. Texto: la 14, para tres, arriba, da al deck."
+    },
+    {
+      "alt": "El quincho de la posada de noche, con mesas y banquitos de madera. Texto: decinos tu número en los comentarios. WhatsApp 096 402 185, enlace en el perfil."
+    }
+  ],
+  "ia": false,
+  "credito_campi": false,
+  "sin_musica": true,
+  "historia": true
+}

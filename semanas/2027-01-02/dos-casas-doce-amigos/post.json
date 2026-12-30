@@ -1,0 +1,38 @@
+{
+  "fecha": "2027-01-02",
+  "hora": "20:00",
+  "tipo": "carrusel",
+  "tema": "Dos casas, doce amigos",
+  "texto": "Dos casas, doce amigos.\n\nEstán en el mismo terreno: seis en cada una, cada una con su piscina y su parrillero. A 3 cuadras de la playa y a 7 del centro.\n\nMandáselo al grupo y que se anoten.\nSeguinos: todos los días subimos a historias las fechas libres.\n\nEn febrero todavía hay lugar en las dos casas.\nWhatsApp 096 402 185 · enlace en el perfil.\n\nImagen aérea: Marcelo Campi (CC BY 3.0), recortada.",
+  "hashtags": [
+    "#PuntaDelDiablo",
+    "#CasaConPiscina",
+    "#UruguayNatural",
+    "#RochaUruguay",
+    "#Verano2027"
+  ],
+  "piezas": [
+    {
+      "alt": "Una de las casas de noche, con luces colgadas en el deck. Texto: dos casas, doce amigos, un plan para febrero."
+    },
+    {
+      "alt": "Living de ALMILU 1 visto desde arriba, con mesa larga, sillones y ventanal. Texto: seis en Almilu 1, la casa del frente."
+    },
+    {
+      "alt": "Escalera de madera y comedor de ALMILU 2. Texto: seis en Almilu 2, la casa del fondo."
+    },
+    {
+      "alt": "Piscina de ALMILU 2 con cerco de madera y pasto. Texto: dos piscinas, una en cada casa."
+    },
+    {
+      "alt": "Espacio techado de ALMILU 2 con mesa de madera y parrillero al fondo. Texto: y el asado, afuera, mesa y parrillero en cada casa."
+    },
+    {
+      "alt": "La costa de Punta del Diablo desde el aire. Texto: mandáselo al grupo. WhatsApp 096 402 185, enlace en el perfil."
+    }
+  ],
+  "ia": false,
+  "credito_campi": true,
+  "sin_musica": true,
+  "historia": true
+}

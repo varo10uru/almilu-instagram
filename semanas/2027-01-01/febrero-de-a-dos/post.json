@@ -1,0 +1,38 @@
+{
+  "fecha": "2027-01-01",
+  "hora": "11:30",
+  "tipo": "carrusel",
+  "tema": "Febrero de a dos",
+  "texto": "Febrero de a dos.\n\nUna habitación de madera con terraza, baño propio y kitchenette, a una cuadra del médano. El desayuno seco te espera en el comedor y a la noche está el quincho.\n\nMandáselo a tu persona y que elija los días.\nSeguinos: todos los días subimos a historias las fechas libres.\n\nEn febrero todavía hay lugar en la posada.\nWhatsApp 096 402 185 · enlace en el perfil.",
+  "hashtags": [
+    "#PuntaDelDiablo",
+    "#EscapadaEnPareja",
+    "#UruguayNatural",
+    "#RochaUruguay",
+    "#Verano2027"
+  ],
+  "piezas": [
+    {
+      "alt": "Ventanal de la habitación 12 abierto a la terraza, con piso y paredes de madera. Texto: febrero de a dos, la 12, en la planta alta de la posada."
+    },
+    {
+      "alt": "Cama matrimonial de la habitación 12, ventilador de techo y ventanal. Texto: dormir sin apuro, cama matrimonial, sábanas incluidas y aire."
+    },
+    {
+      "alt": "Terraza de madera de la habitación 12 con un banco y árboles enfrente. Texto: la terraza, con los árboles enfrente."
+    },
+    {
+      "alt": "Comedor compartido de la posada, con mesa larga de madera, bancos y sillón. Texto: el desayuno, incluido, desayuno seco en el comedor de la posada."
+    },
+    {
+      "alt": "Cartel tallado Buenas Vibras en el quincho de la posada, de noche. Texto: y a la noche, el quincho, con parrilleros y horno de barro."
+    },
+    {
+      "alt": "Hamaca y cartel Yo amo Punta del Diablo en la playa. Texto: ¿con quién te venís en febrero? WhatsApp 096 402 185, enlace en el perfil."
+    }
+  ],
+  "ia": false,
+  "credito_campi": false,
+  "sin_musica": true,
+  "historia": true
+}

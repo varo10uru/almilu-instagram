@@ -1,0 +1,38 @@
+{
+  "fecha": "2027-01-02",
+  "hora": "11:30",
+  "tipo": "carrusel",
+  "tema": "Un día de febrero en la posada",
+  "texto": "Un día de febrero en la posada: desayuno, mar, siesta y fuego.\n\nEstamos a una cuadra del médano. El desayuno seco está incluido y el quincho y los parrilleros son para todos los que se quedan.\n\n¿Qué momento elegís? Contanos en los comentarios.\nSeguinos: todos los días subimos a historias las fechas libres.\n\nEn febrero todavía hay lugar en la posada.\nWhatsApp 096 402 185 · enlace en el perfil.\n\nImagen aérea: Marcelo Campi (CC BY 3.0), recortada.",
+  "hashtags": [
+    "#PuntaDelDiablo",
+    "#UruguayNatural",
+    "#PlayasDeUruguay",
+    "#TurismoUruguay",
+    "#Verano2027"
+  ],
+  "piezas": [
+    {
+      "alt": "Playa larga y médanos de Punta del Diablo desde el aire. Texto: un día de febrero, si te quedás en la posada."
+    },
+    {
+      "alt": "Mesa larga de madera con bancos en el comedor de la posada. Texto: a la mañana, desayuno seco en la mesa larga."
+    },
+    {
+      "alt": "Olas rompiendo sobre las rocas de Punta del Diablo. Texto: al mediodía, el mar de Punta del Diablo."
+    },
+    {
+      "alt": "Deck techado de madera en la planta alta de la posada. Texto: a la siesta, la sombra del deck."
+    },
+    {
+      "alt": "Parrillero de la posada con el fuego prendido, de noche. Texto: a la noche, fuego prendido en los parrilleros."
+    },
+    {
+      "alt": "Vista desde el deck de la posada, con el quincho y los árboles. Texto: ¿qué momento elegís? WhatsApp 096 402 185, enlace en el perfil."
+    }
+  ],
+  "ia": false,
+  "credito_campi": true,
+  "sin_musica": true,
+  "historia": true
+}

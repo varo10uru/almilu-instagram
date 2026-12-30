@@ -1,0 +1,35 @@
+{
+  "fecha": "2026-12-31",
+  "hora": "11:30",
+  "tipo": "carrusel",
+  "tema": "Febrero todavía tiene lugar",
+  "texto": "Febrero todavía tiene lugar.\n\nPara la familia, una casa con su piscina, hasta 6 personas, a 3 cuadras de la playa. De a dos o de a tres, una habitación en la posada, a una cuadra del médano.\n\nMandáselo a quien viene con vos.\nSeguinos: todos los días subimos a historias las fechas libres.\n\nContanos cuántos son y qué días de febrero te sirven.\nWhatsApp 096 402 185 · enlace en el perfil.\n\nImagen aérea: Marcelo Campi (CC BY 3.0), recortada.",
+  "hashtags": [
+    "#PuntaDelDiablo",
+    "#UruguayNatural",
+    "#Verano2027",
+    "#RochaUruguay",
+    "#PlayasDeUruguay"
+  ],
+  "piezas": [
+    {
+      "alt": "Vista aérea de la playa de Punta del Diablo con el pueblo al lado. Texto: febrero todavía tiene lugar, en las casas y en la posada."
+    },
+    {
+      "alt": "Piscina celeste de una de las casas, con cerco de madera y pasto alrededor. Texto: una casa con piscina, hasta 6 personas, a 3 cuadras de la playa."
+    },
+    {
+      "alt": "Habitación 12 de la posada, con cama matrimonial, paredes de madera y ventanal. Texto: una habitación para dos, en la posada, a una cuadra del médano."
+    },
+    {
+      "alt": "Habitación 9 de la posada, con cama matrimonial y otra de una plaza junto al ventanal. Texto: o para tres, cama matrimonial y una de una plaza."
+    },
+    {
+      "alt": "La playa y las olas de Punta del Diablo desde el aire. Texto: ¿qué días de febrero te sirven? WhatsApp 096 402 185, enlace en el perfil."
+    }
+  ],
+  "ia": false,
+  "credito_campi": true,
+  "sin_musica": true,
+  "historia": true
+}

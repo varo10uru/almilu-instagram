@@ -1,0 +1,38 @@
+{
+  "fecha": "2027-01-01",
+  "hora": "20:00",
+  "tipo": "carrusel",
+  "tema": "La piscina es de ustedes",
+  "texto": "La piscina es de ustedes: cada casa tiene la suya.\n\nEntran hasta 6: cuatro camas en el entrepiso y una matrimonial en el cuarto. A 3 cuadras de la playa y a 7 del centro.\n\nMandáselo al grupo de la familia.\nSeguinos: todos los días subimos a historias las fechas libres.\n\nEn febrero todavía hay lugar en las casas. Contanos cuántos son y tus días.\nWhatsApp 096 402 185 · enlace en el perfil.\n\nImagen aérea: Marcelo Campi (CC BY 3.0), recortada.",
+  "hashtags": [
+    "#PuntaDelDiablo",
+    "#CasaConPiscina",
+    "#UruguayNatural",
+    "#RochaUruguay",
+    "#VacacionesEnUruguay"
+  ],
+  "piezas": [
+    {
+      "alt": "Piscina de ALMILU 1 con la casa y su balcón atrás. Texto: la piscina es de ustedes, febrero en familia."
+    },
+    {
+      "alt": "Entrepiso con cuatro camas de una plaza y techo con vigas de madera. Texto: los gurises, arriba, cuatro camas en el entrepiso."
+    },
+    {
+      "alt": "Dormitorio con cama matrimonial, dos veladores y paredes blancas. Texto: los grandes, en su cuarto, cama matrimonial y aire."
+    },
+    {
+      "alt": "Living de la casa con ventanal alto, sillones y estufa a leña. Texto: todos en el living, techo alto, ventanal y mesa larga."
+    },
+    {
+      "alt": "Cocina de la casa con horno, mesada de madera y muebles blancos. Texto: la cocina, completa, con horno, heladera y vajilla."
+    },
+    {
+      "alt": "Las casas de Punta del Diablo y el mar desde el aire. Texto: ¿cuántos son en tu familia? WhatsApp 096 402 185, enlace en el perfil."
+    }
+  ],
+  "ia": false,
+  "credito_campi": true,
+  "sin_musica": true,
+  "historia": true
+}
