@@ -1,0 +1,35 @@
+{
+  "fecha": "2027-01-05",
+  "hora": "11:30",
+  "tipo": "carrusel",
+  "tema": "La valija para febrero",
+  "texto": "La valija para febrero. Guardá esta publicación para cuando vengas.\n\nA las casas: sábanas y toallas. Las frazadas, la vajilla y las ollas ya están.\nA la posada: toallas. Las sábanas ya están.\n¿Viene tu mascota? Preguntanos antes.\n\nSeguinos: todos los días subimos a historias las fechas libres.\n\nEn febrero todavía hay lugar en las casas y en la posada.\nWhatsApp 096 402 185 · enlace en el perfil.\n\nImagen aérea: Marcelo Campi (CC BY 3.0), recortada.",
+  "hashtags": [
+    "#PuntaDelDiablo",
+    "#UruguayNatural",
+    "#TurismoUruguay",
+    "#RochaUruguay",
+    "#Verano2027"
+  ],
+  "piezas": [
+    {
+      "alt": "Playa y casas de Punta del Diablo desde el aire. Texto: la valija para febrero, guardalo para cuando vengas."
+    },
+    {
+      "alt": "Entrepiso de una casa con camas de una plaza y frazadas en el estante. Texto: si venís a una casa, traé sábanas y toallas. Las frazadas están."
+    },
+    {
+      "alt": "Cama matrimonial tendida en la habitación 12 de la posada. Texto: si venís a la posada, traé toallas. Las sábanas están."
+    },
+    {
+      "alt": "Dispensador de agua en la cocina compartida de la posada. Texto: tu botella de agua, en la posada hay dispensador."
+    },
+    {
+      "alt": "Olas entrando entre las rocas. Texto: ¿qué es lo primero que guardás? WhatsApp 096 402 185, enlace en el perfil."
+    }
+  ],
+  "ia": false,
+  "credito_campi": true,
+  "sin_musica": true,
+  "historia": true
+}

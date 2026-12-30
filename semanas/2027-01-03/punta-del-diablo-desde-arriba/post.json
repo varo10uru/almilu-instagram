@@ -1,0 +1,35 @@
+{
+  "fecha": "2027-01-03",
+  "hora": "11:30",
+  "tipo": "carrusel",
+  "tema": "Punta del Diablo desde arriba",
+  "texto": "¿Playa, rocas o pueblo? Contanos en los comentarios dónde te ves en febrero.\n\nNosotros te esperamos con dos casas con piscina, a 3 cuadras de la playa, y con la posada, a una cuadra del médano.\n\nMandáselo a quien todavía no conoce Punta del Diablo.\nSeguinos: todos los días subimos a historias las fechas libres.\n\nEn febrero todavía hay lugar.\nWhatsApp 096 402 185 · enlace en el perfil.\n\nImagen aérea: Marcelo Campi (CC BY 3.0), recortada.",
+  "hashtags": [
+    "#PuntaDelDiablo",
+    "#UruguayNatural",
+    "#PlayasDeUruguay",
+    "#RochaUruguay",
+    "#Verano2027"
+  ],
+  "piezas": [
+    {
+      "alt": "Olas rompiendo contra las rocas de Punta del Diablo, desde el aire. Texto: Punta del Diablo desde arriba, ¿dónde te ves en febrero?"
+    },
+    {
+      "alt": "Playa en curva con el pueblo al lado, desde el aire. Texto: en la playa, con el pueblo ahí nomás."
+    },
+    {
+      "alt": "Olas rompiendo sobre las rocas. Texto: en las rocas, mirando romper las olas."
+    },
+    {
+      "alt": "Calles de tierra y casas de Punta del Diablo desde el aire, con el mar al fondo. Texto: en las calles de tierra, caminando, sin apuro."
+    },
+    {
+      "alt": "La punta, la playa y el pueblo desde el mar. Texto: ¿playa, rocas o pueblo? WhatsApp 096 402 185, enlace en el perfil."
+    }
+  ],
+  "ia": false,
+  "credito_campi": true,
+  "sin_musica": true,
+  "historia": true
+}

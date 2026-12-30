@@ -1,0 +1,38 @@
+{
+  "fecha": "2027-01-04",
+  "hora": "20:00",
+  "tipo": "carrusel",
+  "tema": "¿Cuántos son?",
+  "texto": "¿Cuántos son? Decinos el número en los comentarios.\n\nDe a dos o de a tres, una habitación en la posada, a una cuadra del médano. Hasta seis, una casa con su piscina, a 3 cuadras de la playa. Hasta doce, las dos casas.\n\nSeguinos: todos los días subimos a historias las fechas libres.\n\nEn febrero todavía hay lugar. Contanos tus días.\nWhatsApp 096 402 185 · enlace en el perfil.\n\nImagen aérea: Marcelo Campi (CC BY 3.0), recortada.",
+  "hashtags": [
+    "#PuntaDelDiablo",
+    "#UruguayNatural",
+    "#VacacionesEnUruguay",
+    "#RochaUruguay",
+    "#Verano2027"
+  ],
+  "piezas": [
+    {
+      "alt": "Punta del Diablo desde el aire, con la playa al fondo. Texto: ¿cuántos son? Febrero tiene lugar para todos."
+    },
+    {
+      "alt": "Habitación 12 con mesa para dos, junto al ventanal de la terraza. Texto: dos, una habitación en la posada."
+    },
+    {
+      "alt": "Habitación 9 con cama matrimonial y otra de una plaza. Texto: tres, matrimonial y una de una plaza."
+    },
+    {
+      "alt": "Entrepiso de una de las casas, con cuatro camas de una plaza. Texto: hasta seis, una casa: cuatro camas arriba y la matrimonial."
+    },
+    {
+      "alt": "La cabaña de dos plantas donde están las dos casas. Texto: hasta doce, las dos casas, en el mismo terreno."
+    },
+    {
+      "alt": "Casas y playa de Punta del Diablo desde el aire. Texto: decinos cuántos en los comentarios. WhatsApp 096 402 185, enlace en el perfil."
+    }
+  ],
+  "ia": false,
+  "credito_campi": true,
+  "sin_musica": true,
+  "historia": true
+}

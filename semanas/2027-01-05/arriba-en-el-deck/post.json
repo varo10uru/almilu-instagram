@@ -1,0 +1,35 @@
+{
+  "fecha": "2027-01-05",
+  "hora": "20:00",
+  "tipo": "carrusel",
+  "tema": "Arriba, en el deck",
+  "texto": "Arriba, en el deck: ¿mate o siesta? Contanos en los comentarios.\n\nLa 13 y la 14 están en la planta alta de la posada y entran hasta tres personas en cada una. Tienen baño propio, kitchenette y aire. A una cuadra del médano.\n\nSeguinos: todos los días subimos a historias las fechas libres.\n\nEn febrero todavía hay lugar en la posada.\nWhatsApp 096 402 185 · enlace en el perfil.",
+  "hashtags": [
+    "#PuntaDelDiablo",
+    "#UruguayNatural",
+    "#EscapadaEnPareja",
+    "#TurismoUruguay",
+    "#RochaUruguay"
+  ],
+  "piezas": [
+    {
+      "alt": "Deck de madera de la planta alta de la posada, con árboles y el quincho abajo. Texto: arriba, en el deck, la 13 y la 14, para febrero."
+    },
+    {
+      "alt": "Deck techado de la planta alta, con baranda y árboles. Texto: salís y estás en el deck, techado y con los árboles enfrente."
+    },
+    {
+      "alt": "Habitación 14, de madera, con cama matrimonial y ventilador de techo. Texto: la 14, de madera, con ventilador y aire."
+    },
+    {
+      "alt": "Mesa redonda con dos sillas y tazas en la habitación 13. Texto: la 13, con mesa para el desayuno o el mate."
+    },
+    {
+      "alt": "Ventanal de la habitación 14 que da al deck. Texto: ¿mate o siesta? WhatsApp 096 402 185, enlace en el perfil."
+    }
+  ],
+  "ia": false,
+  "credito_campi": false,
+  "sin_musica": true,
+  "historia": true
+}

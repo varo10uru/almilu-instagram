@@ -1,0 +1,35 @@
+{
+  "fecha": "2027-01-04",
+  "hora": "11:30",
+  "tipo": "carrusel",
+  "tema": "La 8, para dos",
+  "texto": "La 8, para dos.\n\nEstá en la planta baja y da al jardín. Tiene cama matrimonial con sábanas incluidas, baño propio, kitchenette y aire. A una cuadra del médano.\n\nMandásela a tu persona.\nSeguinos: todos los días subimos a historias las fechas libres.\n\nEn febrero todavía hay lugar en la posada.\nWhatsApp 096 402 185 · enlace en el perfil.",
+  "hashtags": [
+    "#PuntaDelDiablo",
+    "#EscapadaEnPareja",
+    "#UruguayNatural",
+    "#TurismoUruguay",
+    "#RochaUruguay"
+  ],
+  "piezas": [
+    {
+      "alt": "Habitación 8 de la posada, de madera, con cama matrimonial y ventanal al jardín. Texto: la 8, para dos, febrero en la posada."
+    },
+    {
+      "alt": "Kitchenette de la habitación 8 con heladera chica, microondas y jarra eléctrica. Texto: tu kitchenette, heladerita, microondas y jarra eléctrica."
+    },
+    {
+      "alt": "Comedor compartido de la posada, con sillón, mesa larga y ventanas. Texto: el comedor compartido, con desayuno seco incluido."
+    },
+    {
+      "alt": "Quincho techado de la posada, de día, con mesas y banquitos de madera. Texto: el quincho, mesas y banquitos a la sombra."
+    },
+    {
+      "alt": "Carteles tallados de la entrada: Bienvenidos, WiFi, Aire y Tele. Texto: ¿a quién se la mandás? WhatsApp 096 402 185, enlace en el perfil."
+    }
+  ],
+  "ia": false,
+  "credito_campi": false,
+  "sin_musica": true,
+  "historia": true
+}
