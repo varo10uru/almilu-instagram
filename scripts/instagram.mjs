@@ -226,6 +226,13 @@ export async function prepararContenedor({ tipo, texto, alts = [], imagenes = []
     await esperarContenedor(id);
     return id;
   }
+  // Historia en video (con la música pegada): sale sin descripción ni enlaces, la API no los permite
+  if (tipo === 'historia-video'){
+    const { id } = await crearContenedor({ media_type: 'STORIES', upload_type: 'resumable' });
+    await subirVideo(id, video);
+    await esperarContenedor(id, { minutos: 15 });
+    return id;
+  }
   if (tipo === 'carrusel'){
     const hijos = [];
     for (const [i, url] of imagenes.entries()){

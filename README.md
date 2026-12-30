@@ -5,7 +5,9 @@ Publica solo, a su hora, lo que ya aprobaste. Es el mismo sistema que se usó pa
 - **Las piezas se arman** en `~/Desarrollo/almilu/web/instagram/` y las revisás en la página de revisión de cada semana.
 - **Lo que marcás "Aprobada"** entra a este repo, en `semanas/<fecha>/<pieza>/`. Nada sin aprobar entra acá.
 - **Los reels salen solos** a las 20:00 (o la `hora` del `post.json`), en Instagram y en la página de Facebook, con la música pegada en el video.
-- **Los carruseles y las fotos van a mano**, porque llevan música y la API no la permite (`"a_mano": true`): a las 11:30, desde la app, en Instagram y Facebook. La Mac lo recuerda a las 11:09 y, si no se subió, otras dos veces. Lo publicado queda anotado en `publicados.json` y no se repite.
+- **La historia de fechas libres sale sola** todos los días desde las 10:00, con música electrónica. La Mac arma el video a las 8:00: si está apagada, sale cuando se prende. Pausarla: `gh variable set HISTORIA_DIARIA --body no -R varo10uru/almilu-instagram`.
+- **Un carrusel puede salir solo, sin música** (`"sin_musica": true`), y con `"historia": true` sale también como historia en video, con música electrónica.
+- **Los demás carruseles y las fotos van a mano**, porque llevan música y la API no la permite (`"a_mano": true`): a las 11:30, desde la app, en Instagram y Facebook. La Mac lo recuerda a las 11:09 y, si no se subió, otras dos veces. Lo publicado queda anotado en `publicados.json` y no se repite.
 - **TikTok** sigue a mano: cada semana queda un kit con los videos y los textos, y lo programás en TikTok Studio (unos 10 minutos).
 
 ## Qué corre, cuándo y cómo se apaga

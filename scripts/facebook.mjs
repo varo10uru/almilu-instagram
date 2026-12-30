@@ -62,8 +62,8 @@ async function subirFoto(url, { temporal = false } = {}){
 }
 
 // Reel, primera parte: abrir la subida y mandar el archivo
-async function subirVideo(archivo){
-  const { video_id: video, upload_url: destino } = await pedir('POST', `${await pagina()}/video_reels`, { upload_phase: 'start' });
+async function subirVideo(archivo, donde = 'video_reels'){
+  const { video_id: video, upload_url: destino } = await pedir('POST', `${await pagina()}/${donde}`, { upload_phase: 'start' });
   const respuesta = await fetch(destino, {
     method: 'POST',
     headers: { Authorization: `OAuth ${token()}`, offset: '0', file_size: String((await stat(archivo)).size) },
@@ -101,6 +101,12 @@ export async function publicarEnFacebook({ tipo, texto, imagenes = [], video, si
     if (simular) return null;
     const r = await pedir('POST', `${id}/photo_stories`, { photo_id: foto });
     return { id: r.post_id, link: null };
+  }
+  if (tipo === 'historia-video'){
+    const subido = await subirVideo(video, 'video_stories');
+    if (simular) return null;
+    const r = await pedir('POST', `${id}/video_stories`, { upload_phase: 'finish', video_id: subido });
+    return { id: r.post_id || subido, link: null };
   }
   if (tipo === 'reel'){
     const subido = await subirVideo(video);

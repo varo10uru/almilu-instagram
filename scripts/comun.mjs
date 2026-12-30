@@ -62,7 +62,7 @@ export async function buscarPosts(rutas){
 // Archivos que tiene que tener un post listo para publicar
 export function archivosDelPost(datos){
   if (datos.tipo === 'reel') return ['reel.mp4', 'portada.jpg'];
-  return (datos.piezas || []).map((_, i) => `${i + 1}.jpg`);
+  return [...(datos.piezas || []).map((_, i) => `${i + 1}.jpg`), ...(datos.historia ? ['historia.mp4'] : [])];
 }
 
 export function existe(ruta){ return existsSync(ruta); }

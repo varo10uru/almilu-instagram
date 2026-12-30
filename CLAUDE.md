@@ -16,6 +16,10 @@ Repo público: GitHub sirve los JPG por raw.githubusercontent para que Meta los 
   licencia en `musica/LICENCIAS.md`. En los reels va pegada en el video. Los carruseles y las fotos llevan `"a_mano": true`
   y se suben desde la app (emulador), con un tema de la biblioteca de Instagram ("LR", libre de regalías: la cuenta es de
   empresa y no tiene los hits). Después se anotan en `publicados.json` con el link y `"a_mano": true`.
+- Historias (30/12/2026, pedido del usuario: solas y solo con música electrónica): la de fechas libres sale sola todos los
+  días desde las 10:00 (`scripts/historia-diaria.mjs`, anotada en `historias.json`; pausa: variable `HISTORIA_DIARIA=no`).
+  Un carrusel con `"historia": true` publica además su `historia.mp4` (1080×1920, música pegada).
+- Carruseles que salen solos: `"sin_musica": true` en vez de `"a_mano": true` (la API no le pone música a un carrusel).
 - Fotos: antes de que una pieza entre a `semanas/`, mirar cada lámina a 1080 px. Se tiene que ver entero y nítido lo que
   dice el texto, sin que la tarjeta lo tape, y sin otros teléfonos, matrículas ni personas.
 - No tocar `~/Desarrollo/orum/instagram` ni nada de @orum.uy (cancelado el 5/11).

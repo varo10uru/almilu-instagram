@@ -86,6 +86,20 @@ async function aFacebook(post, anotado, publicados){
   console.log(`  ${anotado.carpeta}: en Facebook ${anotado.facebook}`);
 }
 
+// Historia en video de un carrusel ("historia": true): las mismas láminas con
+// música electrónica. Va a Instagram y a Facebook, después del carrusel.
+async function publicarHistoria(video, { simular, aFb }){
+  const contenedor = await prepararContenedor({ tipo: 'historia-video', video });
+  if (simular){
+    console.log(`  historia: Instagram la aceptó (contenedor ${contenedor}). No se publicó: es una simulación.`);
+    if (aFb){ await publicarEnFacebook({ tipo: 'historia-video', video, simular: true }); console.log('  historia: Facebook la aceptó. No se publicó: es una simulación.'); }
+    return null;
+  }
+  const { id } = await publicarContenedor(contenedor);
+  console.log(`  historia: publicada ${id}`);
+  return id;
+}
+
 let fallas = 0;
 
 async function publicarPost(post, { simular }){
@@ -200,4 +214,21 @@ for (const post of posts){
     try { await aFacebook(post, nuevo, publicados); } catch (e){ fallas++; console.error(`✗ ${carpeta} en Facebook: ${e.message}`); }
   }
 }
+
+// ----- Las historias de los carruseles ya publicados hoy -----
+for (const post of posts.filter((p) => p.datos.historia)){
+  const carpeta = relative(RAIZ, post.carpeta);
+  const video = join(post.carpeta, 'historia.mp4');
+  const anotado = publicados.find((p) => p.carpeta === carpeta);
+  const guardar = () => writeFile(RUTA_PUBLICADOS, JSON.stringify(publicados, null, 2) + '\n');
+  try {
+    if (op.simular){ await publicarHistoria(video, { simular: true, aFb: vaAFacebook(post) }); continue; }
+    if (!anotado || anotado.fecha !== hoyUY()) continue;
+    if (!anotado.historia){ anotado.historia = await publicarHistoria(video, {}); await guardar(); }
+    if (vaAFacebook(post) && !anotado.historia_facebook){
+      anotado.historia_facebook = (await publicarEnFacebook({ tipo: 'historia-video', video })).id; await guardar();
+    }
+  } catch (e){ fallas++; console.error(`✗ historia de ${carpeta}: ${e.message}`); }
+}
+
 if (fallas) process.exit(1);

@@ -79,14 +79,28 @@ jobs:
           if [ "$SIMULAR" = "true" ]; then args+=(--simular); fi
           node scripts/publicar.mjs "${args[@]}"
 
+      # La historia de fechas libres, una por día (ver scripts/historia-diaria.mjs).
+      # Con "simular" también se ensaya. No corre cuando se pide un post o una fecha puntual.
+      - name: Historia de fechas libres
+        if: ${{ !cancelled() && !inputs.carpeta && !inputs.fecha }}
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          HISTORIA_DIARIA: ${{ vars.HISTORIA_DIARIA }}
+          SIMULAR: ${{ inputs.simular }}
+          FACEBOOK: ${{ inputs.facebook && 'si' || vars.PUBLICAR_EN_FACEBOOK }}
+        run: |
+          if [ -z "$IG_TOKEN" ]; then exit 0; fi
+          if [ "$SIMULAR" = "true" ]; then node scripts/historia-diaria.mjs --simular; else node scripts/historia-diaria.mjs; fi
+
       - name: Anotar en el historial
         # Aunque algo haya fallado: lo que sí se publicó tiene que quedar anotado
         if: always()
         run: |
-          if git diff --quiet -- publicados.json; then exit 0; fi
+          if git diff --quiet -- publicados.json historias.json; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add publicados.json
+          git add publicados.json historias.json
           git commit -m "Historial: publicado el $(TZ=America/Montevideo date +%F)"
           for intento in 1 2 3; do
             git pull --rebase --quiet && git push && exit 0
